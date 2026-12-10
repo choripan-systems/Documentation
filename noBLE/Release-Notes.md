@@ -24,9 +24,11 @@ noBLE's implementation of virtual gear shifting uses an enhanced model that impr
 
 ## Issues Fixed
 
-Increased the Supervisor Timeout of the outbound BLE connections, from 2.5 to 4.0 seconds, to reduce the chance of connection drops when the BLE sensor has a low battery level and is dual-paired over BLE and ANT+.
+* Increased the Supervisor Timeout of the outbound BLE connections, to reduce the chance of connection drops when the BLE sensor has a low battery level and is dual-paired over BLE and ANT+.
 
-Wne noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the sensor in its CSCM notifications.
+* When noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the sensor in its CSCM notifications.
+
+* To reduce the latency of a DIRCON transaction that causes the app configuration to be saved in NVRAM, write the data to NVRAM after noBLE sends out the DIRCON response message.
 
 
 
