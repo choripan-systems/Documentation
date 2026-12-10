@@ -8,7 +8,7 @@
 
 When noBLE is paired with an FTMS-compatible indoor trainer that does not have native support for the Zwift Proto Service, noBLE can add a mock Zwift Proto Service using the FTMS as the back-end.  
 
-The emulation of the Zwift Proto Service is good enough to spoof both the Zwift and RealVelo apps into believing it is connected to a "Zwift Ready" indoor trainer, enabling the virtual gear shifting feature on those apps.
+The emulation of the Zwift Proto Service is good enough to spoof both the Zwift and RealVelo apps into believing they are connected to a "Zwift Ready" indoor trainer, enabling the virtual gear shifting feature on those apps.
 
 ### FTMS Emulation Using Tacx FE-C Service
 
@@ -18,7 +18,7 @@ This feature allows old trainers to work with virtual cycling apps, such as MyWh
 
 ### Enhanced Virtual Shifting
 
-noBLE's implementation of virtual gear shifting uses an enhanced model that improves the ride feel while riding downhill.
+noBLE's implementation of virtual gear shifting has been improved to provide a better "ride feel" while riding downhill.
 
 <br>
 
@@ -26,7 +26,7 @@ noBLE's implementation of virtual gear shifting uses an enhanced model that impr
 
 * Increased the Supervisor Timeout of the outbound BLE connections, to reduce the chance of connection drops when the BLE sensor has a low battery level and is dual-paired over BLE and ANT+.
 
-* When noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the sensor in its CSCM notifications.
+* When noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the cadence sensor in its CSCM notifications.
 
 * To reduce the latency of a DIRCON transaction that causes the app configuration to be saved in NVRAM, write the data to NVRAM after noBLE sends out the DIRCON response message.
 
