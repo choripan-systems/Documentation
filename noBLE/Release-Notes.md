@@ -20,6 +20,8 @@ This feature allows old trainers to work with virtual cycling apps, such as MyWh
 
 noBLE's implementation of virtual gear shifting has been improved to provide a better "ride feel" while riding downhill.
 
+Added new config setting to prevent noBLE from pairing with a gear shift controller device, when the virtual cycling app (RealVelo, Zwift) is in charge of issuing the gear shifts.
+
 <br>
 
 ## Issues Fixed
