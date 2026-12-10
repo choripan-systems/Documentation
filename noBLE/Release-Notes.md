@@ -1,23 +1,32 @@
 # Version 26.12.10
 
+<br>
+
 ## New Features
 
 ### Zwift Proto Service Emulation
 
-When noBLE is paired with an FTMS-compatible indoor trainer that doesn't have native support for the Zwift Proto Service, noBLE can add a mock Zwift Proto Service using the FTMS as the back-end.  
+When noBLE is paired with an FTMS-compatible indoor trainer that does not have native support for the Zwift Proto Service, noBLE can add a mock Zwift Proto Service using the FTMS as the back-end.  
 
 The emulation of the Zwift Proto Service is good enough to spoof both the Zwift and RealVelo apps into believing it is connected to a "Zwift Ready" indoor trainer, enabling the virtual gear shifting feature on those apps.
 
 ### FTMS Emulation Using Tacx FE-C Service
 
-When noBLE is paired with an old indoor trainer that doesn't support the Fitness Machine Service (FTMS), but sopports the Tacx FE-C Service, noBLE can add a mock FTMS using FE-C as the back end.  This feature allows old trainers to work with virtual cycling apps such as MyWhoosh, which require FTMS.
+When noBLE is paired with an old indoor trainer that does not support the Fitness Machine Service (FTMS), but sopports the Tacx FE-C Service, noBLE can add a mock FTMS using FE-C as the back end.  
+
+This feature allows old trainers to work with virtual cycling apps, such as MyWhoosh, which require FTMS.
 
 ### Enhanced Virtual Shifting
 
 noBLE's implementation of virtual gear shifting uses an enhanced model that improves the ride feel while riding downhill.
 
+<br>
+
 ## Issues Fixed
 
-Increased the Supervisor Timeout of the outbound BLE connections, from 2.5 to 4.0 seconds, to reduce the chance of connection drops when the paired BLE sensor has a low battery level.
+Increased the Supervisor Timeout of the outbound BLE connections, from 2.5 to 4.0 seconds, to reduce the chance of connection drops when the BLE sensor has a low battery level and is dual-paired over BLE and ANT+.
+
+Wne noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the sensor in its CSCM notifications.
+
 
 
