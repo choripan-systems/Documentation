@@ -1,4 +1,4 @@
-# Version 26.12.10
+# Version 26.12.16
 
 <br>
 
@@ -31,6 +31,8 @@ Added new config setting to prevent noBLE from pairing with a gear shift control
 * When noBLE is bridging a crank cadence sensor, replace the cadence value sent by the indoor trainer in the Indoor Bike Data notifications, with he cadence value computed from the Crank Revolution Data sent by the cadence sensor in its CSCM notifications.
 
 * To reduce the latency of a DIRCON transaction that causes the app configuration to be saved in NVRAM, write the data to NVRAM after noBLE sends out the DIRCON response message.
+
+* The SHIMANO_2X12_46_30_11_36 gravel drivetrain was incorrectly defined as a 1x12, preventing the user from switching chainrings.
 
 
 
